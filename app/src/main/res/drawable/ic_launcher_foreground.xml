@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal single crisp white dot centered on pure black -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,42a12,12 0 1,1 0,24a12,12 0 1,1 0,-24z" />
+</vector>

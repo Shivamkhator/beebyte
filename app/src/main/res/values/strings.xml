@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BeeByte</string>
+    <string name="notification_listener_label">BeeByte</string>
+    <string name="overlay_channel_name">BeeByte</string>
+    <string name="overlay_channel_description">Keeps BeeByte active.</string>
+    <string name="overlay_notification_title">BeeByte</string>
+    <string name="overlay_notification_text">Active</string>
+    <string name="accessibility_service_label">BeeByte</string>
+    <string name="accessibility_service_description">Displays BeeByte above the status bar. Does not read screen content.</string>
+</resources>

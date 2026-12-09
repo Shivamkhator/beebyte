@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a bug, crash, overlay glitch, or OEM compatibility issue in BeeByte.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open BeeByte and enable overlay
+        2. Trigger...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & OEM skin
+      placeholder: "e.g., Galaxy S24 (One UI 7), Pixel 8, Xiaomi 14 (HyperOS)"
+    validations:
+      required: true
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version
+      placeholder: "e.g., Android 14 (API 34) / Android 15 (API 35)"
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: BeeByte version / commit
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logcat / screenshots (redact private notification content)
+      render: shell

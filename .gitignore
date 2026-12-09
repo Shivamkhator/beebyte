@@ -1,0 +1,36 @@
+# Gradle & Build
+.gradle/
+build/
+**/build/
+*.apk
+!release/app-release.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local configuration & SDK paths
+local.properties
+
+# Signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+signing.properties
+
+# IntelliJ / Android Studio / VS Code
+.idea/
+*.iml
+.vscode/
+*.hprof
+captures/
+
+# Kotlin / KSP
+.kotlin/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
